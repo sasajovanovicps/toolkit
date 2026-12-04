@@ -8,6 +8,14 @@ toolkit:
       commands:
         before: [ ]
         after: [ ]
+    playwright:
+      dir: playwright-tests
+      project: ~
+      grep: ~
+      options: ''
+      commands:
+        before: [ ]
+        after: [ ]
     phpunit:
       options: ''
       execution: default
